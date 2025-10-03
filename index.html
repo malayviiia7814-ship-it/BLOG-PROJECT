@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Awesome Blog</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="heera.css">           
+</head>
+<body>
+    <div class="wrap">
+    <nav>
+        <div class="brand">Awesome Blog</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Articles</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <button class="toggle-btn" onclick="document.body.classList.toggle('dark')">Toggle Dark</button>
+        </div>
+    </nav>
+    <header>
+        <h1>Insights and Inspiration</h1>
+        <p>Sharing tutorials, design tips, and personal stories</p>
+    </header>
+    </div>
+    <div class="layout">
+        <main>
+            <section class="grid">
+                <article class="post">
+                    <img src="https://picsum.photos/400/250?ramdp=11" alt="Post image">
+                    <h2>Mastering Flexbox in Css</h2>
+                    <p>A complete guide to using flexbox for modern layouts.</p>
+                </article>
+                <article class="post">
+                    <img src="https://picsum.photos/400/250?ramdp=12" alt="Post image">
+                    <h2>Writing clean HTML</h2>
+                    <p>Best practice to keep your code readable and efficient.</p>
+                </article>
+                <article class="post">
+                    <img src="https://picsum.photos/400/250?ramdp=13" alt="Post image">
+                    <h2>Dark mode Design</h2>
+                    <p>How to design interfaces that shine in dark themes.</p>
+                </article>
+                <article class="post">
+                    <img src="https://picsum.photos/400/250?ramdp=14" alt="Post image">
+                    <h2>Top 5 free Resources</h2>
+                    <p>Webseries and tools that every developer should know</p>
+                </article>
+            </section>
+            <div class="cta">
+                <h2>Subscribe to the Newsletter</h2>
+                <p>Never miss an update join our community.</p>
+                <a href="#">Join Now</a>
+            </div>
+        </main>
+        <aside class="sidebar">
+            <h1>Popular Post</h1>
+            <ul>
+                <li><a href="#">Css Grid vs Flexbox</a></li>
+                <li><a href="#">10 Javascrip one-liners</a></li>
+                <li><a href="#">Designing with Whitespace</a></li>
+            </ul>
+            <h3 style="margin-top: 20px;">Categories</h3>
+            <ul>
+                <li><a href="#">Web development</a></li>
+                <li><a href="#">UI/Ux design</a></li>
+                <li><a href="#">Productivity</a></li>
+            </ul>
+        </aside>
+    </div>
+    <footer>
+        <div>© 2025 AwesomeBlog – Built with ❤ using HTML & CSS</div>
+    </footer>
+</body>
+</html>
